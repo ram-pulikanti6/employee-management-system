@@ -1,0 +1,41 @@
+#Unrelated files
+*.exe
+*.zip
+order-management/
+
+#Spring Boot
+**/target/
+*.class
+
+#React and Angular
+**/node_modules/
+**/dist/
+**/.angular/
+**/coverage/
+
+#Environment files and secrets
+.env
+.env.*
+!.env.example
+
+#IDE files
+.idea/
+.vscode/
+
+#OS files
+.DS_Store
+Thumbs.db
+
+#Gradle
+**/.gradle/
+**/build/
+
+#Logs
+*.log
+
+#Gradle files
+employee-management/build.gradle
+employee-management/settings.gradle
+employee-management/gradlew
+employee-management/gradlew.bat
+employee-management/gradle/
